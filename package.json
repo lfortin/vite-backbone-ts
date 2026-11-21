@@ -26,6 +26,7 @@
     "build:visualize": "tsc && vite build --config vite.visualizer.config.ts",
     "build:visualize:cdn": "tsc && vite build --config vite-cdn.visualizer.config.ts",
     "build:visualize:basic": "tsc && vite build --config vite-basic.visualizer.config.ts",
+    "build:visualize:nitro": "tsc && vite build --config vite-nitro.visualizer.config.ts",
     "preview": "vite preview",
     "preview:cdn": "vite preview --config vite-cdn.config.ts",
     "preview:basic": "vite preview --config vite-basic.config.ts",
